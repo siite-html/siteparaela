@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+    <meta charset='utf-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <title>para meu amor!❤️</title>
+    <link rel='stylesheet' href='main.css'>
+</head>
+<body>
+    <h1>Bem vinda ao nosso site, minha linda!</h1>
+    <p>Aqui você vai encontrar <strong>muita coisa sobre nós e para nós!</strong>
+    </p>
+    <p>GUIA RÁPIDO DE TUDO QUE TERÁ AQUI:
+    </p>
+    <ul>
+ <li>NOSSAS FOTOS</li>  
+ <li>MENSAGENS CARINHOSAS</li>   
+ <li>NOSSA HISTÓRIA</li>  
+ <li>NOSSOS SONHOS</li>
+ <li><strong>E TUDO MAIS!</strong></li>
+    </ul>
+<p>
+    <strong>Vamos começar?</strong> 
+</p>
+<p>
+    De ínicio, deixo aqui uma playlist do spotify nossa, para escutar em qualquer momento.
+</p>
+<a href="https://open.spotify.com/playlist/4P5syMTdl0BtyhCbxFAPyJ?si=ea8e374435a84ffa&pt=b3a4610ca3217aeb9547582e82a4bb48"><h2>spotify.clique.aqui</h2></a>
+<h1>GALERIA DE FOTOS:</h1>
+<p>AQUI TEM ALGUMAS FOTOS DE MOMENTOS NOSSOS.</p>
+<div class="galeria">
+  <img src="img/foto1.jpg">
+  <img src="img/foto11.jpg">
+  <img src="img/foto13.jpg">
+  <img src="img/foto14.jpg">
+  <img src="img/foto2.jpg">
+  <img src="img/foto3.jpg">
+  <img src="img/foto5.jpg">
+  <img src="img/foto8.jpg">
+  <img src="img/foto9.jpg">
+</div>
+
+<style>
+.galeria {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.galeria img {
+  width: 150px;
+}
+.galeria img {
+  width: 30%;
+}
+</style>
+<h1>Diário de metas:</h1>
+<p>ESCREVA ABAIXO METAS QUE VOCÊ QUER PARA NÓS:</p>
+<textarea class="caixa"></textarea>
+
+<style>
+.caixa {
+  width: 100%;
+  height: 200px;
+}
+</style>
+<h1>NOSSA HISTÓRIA:</h1>
+<p>
+<strong>Nos conhecemos em 2024, e no dia 31 de maio, oficializamos nosso "namorinho"
+1 ano depois, no dia 03 de agosto, começamos a namorar oficialmente, e desde
+então seguimos juntos, buscando sempre Deus em nossa vida.</strong>
+</p>
+<h1>JOGO PARA SABER QUEM É MAIS CHEIROSO:</h1>
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Desafio do Banho 🚿</title>
+
+  <style>
+    body {
+      font-family: Arial;
+      text-align: center;
+      background: linear-gradient(to right, #74ebd5, #ACB6E5);
+      color: #333;
+    }
+
+    h1 {
+      margin-top: 20px;
+    }
+
+    .container {
+      display: flex;
+      justify-content: center;
+      gap: 50px;
+      margin-top: 30px;
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.2);
+      width: 200px;
+    }
+
+    img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    button {
+      margin-top: 10px;
+      padding: 10px;
+      border: none;
+      border-radius: 10px;
+      background: #4CAF50;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #45a049;
+    }
+
+    .ranking {
+      margin-top: 40px;
+      background: white;
+      display: inline-block;
+      padding: 20px;
+      border-radius: 15px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1>🚿 Desafio do Banho 🚿</h1>
+  <p>Quem toma mais banho? 😏</p>
+
+  <div class="container">
+
+    <!-- Você -->
+    <div class="card">
+      <h2>Luis</h2>
+      <img src="img/sua_foto.jpg">
+      <p>Banhos: <span id="luis">0</span></p>
+      <button onclick="addLuis()">+1 Banho</button>
+    </div>
+
+    <!-- Sua namorada -->
+    <div class="card">
+      <h2>Anne</h2>
+      <img src="img/foto_anne.jpg">
+      <p>Banhos: <span id="anne">0</span></p>
+      <button onclick="addAnne()">+1 Banho</button>
+    </div>
+
+  </div>
+
+  <div class="ranking">
+    <h2>🏆 Ranking Geral</h2>
+    <p id="resultado">Ninguém ganhou ainda 😴</p>
+  </div>
+
+  <script>
+    let luis = 0;
+    let anne = 0;
+
+    function addLuis() {
+      luis++;
+      document.getElementById("luis").innerText = luis;
+      atualizarRanking();
+    }
+
+    function addAnne() {
+      anne++;
+      document.getElementById("anne").innerText = anne;
+      atualizarRanking();
+    }
+
+    function atualizarRanking() {
+      let resultado = document.getElementById("resultado");
+
+      if (luis > anne) {
+        resultado.innerText = "Luis tá mais cheiroso 😎";
+      } else if (anne > luis) {
+        resultado.innerText = "Anne tá ganhando 😍";
+      } else {
+        resultado.innerText = "Empate! 😳";
+      }
+    }
+  </script>
+
+</body>
+</html>
+
+<p>Eu te amo, meu amor! Você merece o mundo.</p>
+
+<h1>FIM</h1>
+</body>
+</html>
